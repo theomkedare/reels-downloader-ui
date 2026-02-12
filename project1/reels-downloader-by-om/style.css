@@ -1,0 +1,149 @@
+/* Background Gradient Animation */
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(-45deg, #a1c4fd, #c2e9fb, #d4fc79, #96e6a1);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Glassy Container */
+.container {
+    width: 400px;
+    margin: 60px auto;
+    padding: 30px 40px;
+    border-radius: 16px;
+    background: rgba(20, 20, 20, 0.6);
+    /* Dark semi-transparent */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+    color: #fff;
+    /* White text */
+}
+
+.container input,
+.container select,
+.container button {
+    width: 100%;
+    max-width: 100%;
+    /* prevents overflow */
+    box-sizing: border-box;
+    /* ensures padding doesn't stretch width */
+}
+
+.container h1,
+.container p,
+.container label {
+    color: #ffffff;
+}
+
+@keyframes fadeIn {
+    0% {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Heading Styling */
+h1 {
+    margin: 0 0 20px;
+    font-size: 1.4em;
+    line-height: 1.5em;
+}
+
+h1 span {
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffd700;
+}
+
+h1 strong {
+    font-size: 26px;
+    color: #00ffe1;
+}
+
+/* Input, Select, Button */
+input,
+select,
+button {
+    width: 100%;
+    margin: 12px 0;
+    padding: 12px;
+    font-size: 1em;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+input,
+select {
+    background: rgba(255, 255, 255, 0.9);
+    color: #000;
+}
+
+button {
+    background: linear-gradient(to right, #ff416c, #ff4b2b);
+    color: white;
+    font-weight: bold;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+button:hover {
+    background: linear-gradient(to right, #ff4b2b, #ff416c);
+    transform: scale(1.05);
+}
+
+/* Error Messages */
+.messages {
+    background: rgba(255, 0, 0, 0.1);
+    padding: 10px;
+    border-radius: 8px;
+    color: #ffbcbc;
+    margin-bottom: 10px;
+}
+
+/* Footer Instagram Link */
+.footer-link {
+    margin-top: 25px;
+    font-size: 0.9em;
+    color: #ddd;
+}
+
+.footer-link a {
+    color: #00ffe1;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer-link a:hover {
+    text-decoration: underline;
+}

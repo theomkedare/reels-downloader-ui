@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description"
+        content="Download Instagram Reels and YouTube Shorts in 720p/1080p. Fast, free and simple tool made by OM.">
+    <meta name="keywords" content="Instagram reel downloader, YouTube shorts downloader, download reels online, by OM">
+    <meta name="author" content="OM">
+    <meta property="og:title" content="Reels/Shorts Downloader by OM">
+    <meta property="og:description"
+        content="Simple and powerful Reels Downloader created by OM. Download your favorite videos easily.">
+
+    <title>Reels/Shorts Downloader by OM</title>
+    <link rel="stylesheet" href="style.css">
+
+<body>
+    <div class="container">
+        <h1><span>🔥 Reels/Shorts Downloader</span> <br> by <strong>OM</strong></h1>
+
+        <form action="https://reels-flask-backend.onrender.com" method="POST">
+            <input type="text" name="url" placeholder="Enter YouTube or Instagram URL" required>
+
+            <select id="format" name="format" onchange="toggleResolution()">
+                <option value="mp4">🎥 MP4 (Video)</option>
+                <option value="mp3">🎵 MP3 (Audio)</option>
+            </select>
+
+            <div id="resolution-wrapper">
+                <select name="resolution" id="resolution">
+                    <option value="480p">480p</option>
+                    <option value="720p" selected>720p</option>
+                    <option value="1080p">1080p</option>
+                    <option value="1440p">1440p</option>
+                    <option value="2160p">2160p (4K)</option>
+                </select>
+            </div>
+
+            <button type="submit">⬇️ Download Now</button>
+        </form>
+        <p class="footer-link">
+            Made with ❤️ by <strong>OM</strong> —
+            <a href="https://www.instagram.com/opxeditzz/" target="_blank">@opxeditzz</a>
+        </p>
+    </div>
+
+    <script>
+        function toggleResolution() {
+            const format = document.getElementById('format').value;
+            const resolutionWrapper = document.getElementById('resolution-wrapper');
+            resolutionWrapper.style.display = (format === 'mp4') ? 'block' : 'none';
+        }
+        window.onload = toggleResolution;
+    </script>
+</body>
+
+</html>
